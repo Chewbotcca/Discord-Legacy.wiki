@@ -2,7 +2,7 @@
 
 Currently our meme database is pretty small, help increase it!
 
-Current Memes:
+## Current Memes:
 
 ```rickroll``` - Meme Url: https://media.giphy.com/media/AXQaLoWMeSmRy/giphy.gif - Submitted by: Chew
 
@@ -12,9 +12,10 @@ Current Memes:
 
 Submit a Meme by typing: ```%^memedb submit```
 
-Top Meme Submitters:
+## Top Meme Submitters:
 
 1) Chew - 2 Memes
+
 2) Asymmetrically - 1 Meme
 
 I add as many memes as I can, let me know what you want!
