@@ -13,7 +13,7 @@ Is the bot online?
 
 ```%^rate``` - Rate something out of 10. Using ```%^rate 10``` will show "@user has rated 10/10"
 
-```%^memedb``` - Searches the Chewbotcca's Memedb for a meme. Memedb wiki page coming soon!
+```%^memedb``` - Searches the Chewbotcca's Memedb for a meme. [Check out the memedb here](https://chewsterchew.github.io/Chewbotcca/)
 
 ## Informational Commands
 
