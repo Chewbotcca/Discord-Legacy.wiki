@@ -1,5 +1,7 @@
 # Commands
 
+**All commands are _Case Sensitive_**
+
 ## Simple Ping Commands
 Is the bot online?
 
