@@ -1,1 +1,1 @@
-# Moved to --> https://chewsterchew.github.io/Chewbotcca/
+# Moved to --> http://memedb.chewcraft.me
