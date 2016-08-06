@@ -2,20 +2,20 @@
 
 **All commands are _Case Sensitive_**
 
-## Simple Ping Commands
+## Simple Ping Command
 Is the bot online?
 
 ```%^ping``` -  Responds with "Pong!"
 
-```%^who is champ``` - Responds with "John Cena!"
-
 ## Fun Commands
 
-```%^namemc``` - Searches namemc.com for a username. Type in username after the command and it will bring search results for that username.
+```%^namemc``` - Searches namemc.com for a username, UUID, or server IP. Type in username, UUID, or server IP after the command and it will bring search results.
 
-```%^rate``` - Rate something out of 10. Using ```%^rate 10``` will show "@user has rated 10/10"
+```%^rate``` - Rate something out of 10. Example: Using ```%^rate 10``` will show "@user has rated 10/10"
 
-```%^memedb``` - Searches the Chewbotcca's Memedb for a meme. [Check out the memedb here](https://chewsterchew.github.io/Chewbotcca/)
+```%^memedb``` - Searches Chewbotcca's MemeDB for a meme. [Check out the memedb here](http://memedb.chewcraft.me)
+
+```%^rip``` - RIP a user! Do not mention them or link will also rip
 
 ## Informational Commands
 
@@ -23,3 +23,6 @@ Is the bot online?
 
 ```%^code``` - Provides a link to the GitHub Source Code
 
+```%^invite``` - Invite the bot to your server!
+
+```%^stats``` - Show basic stats for Chewbotcca.
