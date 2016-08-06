@@ -3,26 +3,22 @@
 **All commands are _Case Sensitive_**
 
 ## Simple Ping Command
-Is the bot online?
-
-```%^ping``` -  Responds with "Pong!"
+Command |  Description |  Usage
+----------------|--------------|-------
+```%^ping``` |  Responds with "Pong!" | `%^ping`
 
 ## Fun Commands
-
-```%^namemc``` - Searches namemc.com for a username, UUID, or server IP. Type in username, UUID, or server IP after the command and it will bring search results.
-
-```%^rate``` - Rate something out of 10. Example: Using ```%^rate 10``` will show "@user has rated 10/10"
-
-```%^memedb``` - Searches Chewbotcca's MemeDB for a meme. [Check out the memedb here](http://memedb.chewcraft.me)
-
-```%^rip``` - RIP a user! Do not mention them or link will also rip
+Command |  Description |  Usage
+----------------|--------------|-------
+```%^namemc``` | Searches namemc.com for a username, UUID, or server IP. Type in username, UUID, or server IP after the command and it will bring search results. | `%^namemc ChewLeKitten` or `%^namemc play.chewcraft.me`
+```%^rate``` | Rate something out of 10| `%^rate 10`
+```%^memedb``` | Searches Chewbotcca's MemeDB for a meme. [Check out the memedb here](http://memedb.chewcraft.me) | `%^memedb nicememe`
+```%^rip``` | RIP a user! Do not mention them or link will also rip. | `%^rip Chew`
 
 ## Informational Commands
-
-```%^help``` - Shows Commands (will eventually lead to this)
-
-```%^code``` - Provides a link to the GitHub Source Code
-
-```%^invite``` - Invite the bot to your server!
-
-```%^stats``` - Show basic stats for Chewbotcca.
+Command |  Description |  Usage
+----------------|--------------|-------
+```%^help``` | Shows Commands (will eventually lead to this) | `%^help`
+```%^code``` | Provides a link to the GitHub Source Code | `%^code`
+```%^invite``` | Invite the bot to your server! | `%^invite`
+```%^stats``` | Show basic stats for Chewbotcca. | `%^stats`
