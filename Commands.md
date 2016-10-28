@@ -16,4 +16,4 @@ Command |  Description |  Usage
 `%^stats` | Shows basic stats for Chewbotcca. | `%^stats`
 `%^rip` | Makes someone or something rip. No spaces, letters and numbers only. | `%^rip Chew`
 `%^memedb` | Shows a list of the entire meme database, or if arguments are provided, searches for that meme. | `%^memedb` or `%^memedb rickroll`
-`%^status | Set's Chewbotcca's Playing Status. **BOT OWNER ONLY** | `%^status John Cena is lit.`
+`%^status  |  Set's Chewbotcca's Playing Status. **BOT OWNER ONLY**  |  `%^status John Cena is lit.`
